@@ -19,7 +19,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/362460?v=4
 source:
   project: https://github.com/okta/okta-mcp-server
-  commit: 9a7e9092063d776dffd86ebd7529c957ca439380
+  commit: 104c46d5eba883351c752d99b08b8f9afbfd86bf
 run:
   volumes:
     - "okta-mcp-server-keyring:/root/.local/share/python_keyring"
