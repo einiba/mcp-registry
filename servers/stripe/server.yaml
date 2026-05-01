@@ -12,7 +12,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/856813?s=200&v=4
 source:
   project: https://github.com/stripe/agent-toolkit
-  commit: 5af4bcd15813cbcbd91baceeb5ec79cf975035f1
+  commit: f6e8ff385e15f24cee5986518221228b7dc9ac6d
   directory: tools/modelcontextprotocol
 run:
   command:
